@@ -13,7 +13,8 @@ export function createBuyOneGetSecondHalfPriceOffer(productCode: string): Offer 
       }
       
       const pairsCount = Math.floor(matchingItems.length / 2);
-      const discount = pairsCount * (product.price / 2);
+      const discountPerPair = Math.round((product.price / 2) * 100) / 100;
+      const discount = pairsCount * discountPerPair;
       
       return discount;
     },
