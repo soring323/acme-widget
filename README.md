@@ -39,8 +39,10 @@ A proof of concept shopping basket implementation for Acme Widget Co, built with
 ### Installation
 
 ```bash
-npm install
+npm install --legacy-peer-deps
 ```
+
+> **Note**: The `--legacy-peer-deps` flag is required due to Storybook 7's peer dependency on React 18, while this project uses React 19.
 
 ### Development
 
