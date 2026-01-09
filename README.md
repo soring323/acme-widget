@@ -53,8 +53,23 @@ Open [http://localhost:5173](http://localhost:5173) in your browser.
 ### Testing
 
 ```bash
+# Unit tests
 npm test
+
+# E2E tests (requires Playwright browsers)
+npm run test:e2e
+
+# Install Playwright browsers (first time only)
+npx playwright install chromium
 ```
+
+### Storybook
+
+```bash
+npm run storybook
+```
+
+Open [http://localhost:6006](http://localhost:6006) to view component documentation.
 
 ### Build
 
@@ -107,4 +122,6 @@ These test cases are verified by the unit tests:
 - **TypeScript** - Type safety
 - **Vite** - Build tool
 - **Tailwind CSS** - Styling
-- **Vitest** - Testing
+- **Vitest** - Unit testing
+- **Playwright** - E2E testing
+- **Storybook** - Component documentation
